@@ -1,8 +1,5 @@
 {
   "version": 2,
-  "builds": [
-    { "src": "birthday.html", "use": { "file": "birthday.html" } }
-  ],
   "routes": [
     { "src": "/(.*)", "dest": "birthday.html" }
   ]
